@@ -1,0 +1,13 @@
+# 원본 데이터와 중간 결과 (README의 출처에서 내려받기)
+*.zip
+*.part
+*.tsv
+*.csv
+
+# 파이썬, 편집기, 운영체제가 만드는 파일
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
